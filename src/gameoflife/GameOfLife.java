@@ -77,7 +77,7 @@ public class GameOfLife {
         System.out.println();
         for (int i = 0; i < gridSizeY; i++) {
             for (int j = 0; j < gridSizeX; j++) {
-                System.out.print((grid[i][j] == 1 ? "▓" : "░") + " ");
+                System.out.print((grid[i][j] == 1 ? "▄" : " ") + " ");
             }
             System.out.println();
         }
